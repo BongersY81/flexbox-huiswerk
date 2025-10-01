@@ -1,0 +1,88 @@
+.navbar-one {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-one ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+
+
+}
+
+ul {
+    list-style: none;
+}
+
+.navbar-two {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar-two ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: 100%;
+
+}
+
+ul {
+    list-style: none;
+}
+
+.navbar-three {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar-three ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.navbar-four {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.navbar-four ul {
+    display: flex;
+    flex-direction: row;
+    border: red solid 1px;
+}
+
+.my-list {
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+}
+
+.navbar-five {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+.navbar-five ul {
+    flex-direction: row;
+    justify-content: flex-start;
+}
+
