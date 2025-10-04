@@ -1,0 +1,168 @@
+/*////////////////////////
+   Table of Contents
+   1. Global Styles
+   2. opdracht 2a
+   3. opdracht 2b
+       opdracht 2c
+     opdracht 2d
+     opdracht 2e
+       4.1 Header
+       4.2 Introduction
+       etc.
+   5. Media queries
+/*!///////////////////////!*/
+
+/* ------------------------------- 1. Global Styles -------------------------------- */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* ------------------------------- opdracht 2a----------------------------------- */
+body {
+    display: flex;
+    flex-direction: row;
+    /*justify-content: space-between;*/
+    height: 100vh;
+
+}
+.nav-wrapper {
+    display: flex;
+    flex-direction: column;
+    /*    justify-content: space-between;*/
+    gap: 2px;
+    /*flex-basis: 250px;*/
+    flex-shrink: 0;
+    flex-grow: 1;
+    border: purple solid 3px;
+}
+
+.container-hmf {
+    display: flex;
+    flex-direction: column;
+    /*    justify-content: flex-start;*/
+    /*flex-basis: 250px;*/
+    flex-grow: 8;
+    flex-shrink:1;
+    overflow-y: auto;
+    border: red solid 3px;
+    background-color: yellow;
+
+
+}
+
+/*.header-wrapper {*/
+/*    display: flex;*/
+/*    flex-direction: row;*/
+/*    justify-content: flex-start ;*/
+/*    flex-basis: 250px;*/
+/*    flex-grow: 1;*/
+/*    width: 100%;*/
+/*    border: darkblue solid 3px;*/
+/*}*/
+
+.main-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-grow: 1;
+    border: darkorchid solid 3px;
+}
+
+
+.footer-wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-basis: 30px;
+    background-color: #383838;
+    color: white;
+
+}
+
+/*!*!* ------------------------------- opdracht 2b--------------------------------------- **! */
+li {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    list-style-type: none;
+    gap: 1em
+
+}
+.nav-item {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 12px;
+    /*flex-direction: column;*/
+}
+
+.nav-wrapper {
+
+}
+
+
+/*!*!* --------------- opdracht 2c----------------------- *!*!*/
+.button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.header-wrapper {
+background-image: url("../assets/placeholder-image.svg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-basis: 500px;
+}
+
+/*!*!* --------------- opdracht 2d --------------------------- *!*!*/
+
+/*!*!* ------------------------------- opdracht 2e ---------------------------------------- *!*!*/
+
+/*!*!* --------------- 4.1 Header ------------------------- *!*!*/
+
+/*!*!* --------------- 4.2 Introduction.  ------------------- *!*!*/
+
+/*!*!* ------------------------------- 5. Media queries ---------------------------------------- *!*!*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*.nav-wrapper {*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    align-items: flex-start;*/
+/*    justify-content: flex-start;*/
+/*    border: green solid 3px;*/
+/*}*/
+/*.nav-item {*/
+/*    display: flex;*/
+/*    flex-direction: column;*/
+/*    align-items: flex-start;*/
+/*    flex-basis: auto;*/
+
+/*}*/
